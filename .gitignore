@@ -1,0 +1,31 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dylib
+
+# 可执行文件（无扩展名的编译结果，按你的命名习惯加）
+race1
+race2
+race1_tsan
+race2_tsan
+thread_basic
+thread_basic_tsan
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.log
